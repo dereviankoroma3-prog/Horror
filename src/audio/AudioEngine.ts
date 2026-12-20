@@ -4,8 +4,9 @@
 //   dark horror soundtrack (deep drone, detuned music-box chimes, attic wind, creaks)
 // - Flash sounds intentionally omitted per user request.
 
-export const MUSIC_URL = '/assets/aistudio/01._Blank_Shell_2cacfca7.mp3';
-export const JUMPSCARE_URL = '/assets/aistudio/Video_Project_5_c94b0fc1.m4a';
+const BASE_URL = import.meta.env.BASE_URL || '/';
+export const MUSIC_URL = `${BASE_URL}assets/aistudio/01._Blank_Shell_2cacfca7.mp3`;
+export const JUMPSCARE_URL = `${BASE_URL}assets/aistudio/Video_Project_5_c94b0fc1.m4a`;
 
 class HorrorAudioEngine {
   private bgMusic: HTMLAudioElement | null = null;
