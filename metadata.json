@@ -1,0 +1,6 @@
+{
+  "name": "IT SEE YOU.",
+  "description": "An atmospheric 3D web horror game with a 7-second flash-reveal opening, Backrooms-inspired procedural audio, a dark two-story house, and a timed jumpscare.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

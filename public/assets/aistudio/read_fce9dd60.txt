@@ -1,0 +1,10 @@
+How to open BathRoom go to the command.txt and copy all 
+
+1. press windows + R and write cmd and press ok
+2. paste command and press enter
+3. open main.py
+
+That's all bye!
+
+
+Write by Roma
